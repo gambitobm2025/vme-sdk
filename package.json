@@ -1,0 +1,17 @@
+{
+  "name": "@vizual/vme-sdk",
+  "version": "1.0.0",
+  "description": "Vizual Media Engine SDK",
+  "type": "module",
+  "main": "vmeClient.js",
+  "exports": {
+    ".": "./vmeClient.js"
+  },
+  "keywords": [
+    "vizual",
+    "cloud",
+    "storage",
+    "sdk"
+  ],
+  "license": "MIT"
+}
